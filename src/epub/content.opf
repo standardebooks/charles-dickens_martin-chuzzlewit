@@ -35,33 +35,33 @@
 		<meta property="title-type" refines="#fulltitle">expanded</meta>
 		<meta property="file-as" refines="#fulltitle">Life and Adventures of Martin Chuzzlewit, The</meta>
 		<dc:subject id="subject-1">Satire</dc:subject>
-		<dc:subject id="subject-2">England--Fiction</dc:subject>
-		<dc:subject id="subject-3">Bildungsromans</dc:subject>
-		<dc:subject id="subject-4">Young men--Fiction</dc:subject>
-		<dc:subject id="subject-5">Grandfathers--Fiction</dc:subject>
-		<dc:subject id="subject-6">Adventure stories</dc:subject>
-		<dc:subject id="subject-7">British--United States--Fiction</dc:subject>
-		<dc:subject id="subject-8">Black humor</dc:subject>
-		<dc:subject id="subject-9">Avarice--Fiction</dc:subject>
-		<dc:subject id="subject-10">United States--Description and travel--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-1">LCSH</meta>
 		<meta property="term" refines="#subject-1">sh85117645</meta>
+		<dc:subject id="subject-2">England--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-2">LCSH</meta>
 		<meta property="term" refines="#subject-2">Unknown</meta>
+		<dc:subject id="subject-3">Bildungsromans</dc:subject>
 		<meta property="authority" refines="#subject-3">LCSH</meta>
 		<meta property="term" refines="#subject-3">sh2003003087</meta>
+		<dc:subject id="subject-4">Young men--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-4">LCSH</meta>
 		<meta property="term" refines="#subject-4">sh2008114024</meta>
+		<dc:subject id="subject-5">Grandfathers--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-5">LCSH</meta>
 		<meta property="term" refines="#subject-5">sh2008105028</meta>
+		<dc:subject id="subject-6">Adventure stories</dc:subject>
 		<meta property="authority" refines="#subject-6">LCSH</meta>
 		<meta property="term" refines="#subject-6">sh85001072</meta>
+		<dc:subject id="subject-7">British--United States--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-7">LCSH</meta>
 		<meta property="term" refines="#subject-7">sh2007101976</meta>
+		<dc:subject id="subject-8">Black humor</dc:subject>
 		<meta property="authority" refines="#subject-8">LCSH</meta>
 		<meta property="term" refines="#subject-8">sh85014576</meta>
+		<dc:subject id="subject-9">Avarice--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-9">LCSH</meta>
 		<meta property="term" refines="#subject-9">sh2007101762</meta>
+		<dc:subject id="subject-10">United States--Description and travel--Fiction</dc:subject>
 		<meta property="authority" refines="#subject-10">LCSH</meta>
 		<meta property="term" refines="#subject-10">Unknown</meta>
 		<meta property="schema:genre">Fiction</meta>
